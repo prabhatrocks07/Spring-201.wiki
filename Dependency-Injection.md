@@ -49,3 +49,13 @@
 
 * AnnotationConfigApplicationContext - Implementation class
 * Beans by default are singleton.@Scope can be used to make them prototype
+
+## Using Spring to create objects
+
+* Create a Maven Project, add dependecies 
+
+`<dependency>
+<groupId>org.springframework</groupId>
+<artifactId>spring-context</artifactId>
+<version>4.3.1.RELEASE</version>
+</dependency>`
