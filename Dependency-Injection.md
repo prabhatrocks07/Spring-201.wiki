@@ -29,3 +29,12 @@
 
 * Beans - Object of a POJO classes.
 * Container - Holder of all beans
+
+## Annotations
+
+1. @Configuration - This tells spring framework about the class that is capable of providing functions to create beans
+2. @Bean - This tells spring framework about the functions capable of creating beans
+3. @Scope - This tells spring the object type - singleton or prototype.
+4. @Qualifier - Tells which bean to connect
+5. @Autowired - Connect dependency to dependent
+6. @Component
