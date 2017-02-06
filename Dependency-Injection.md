@@ -22,5 +22,10 @@
 
 ## Terms
 
+* **Dependent Class** - e.g. CarShowroom, The class which is dependent on dependency class
+* **Dependency Class** - e.g. Car, The class which is being dependent on.
+
+## Defenition
+
 * Beans - Object of a POJO classes.
 * Container - Holder of all beans
