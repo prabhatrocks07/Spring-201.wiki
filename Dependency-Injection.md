@@ -19,3 +19,5 @@
 4. Dependency between classes was solved by making dependency class member of dependent class.
 5. By making one class member of other class, it becomes responsibility of the dependent class to take care of everything.
 6. Changes in one impacts the other
+
+[Terms](https://github.com/awantik/spring-MindTree-9/wiki/Dependency-Injection#terms)
