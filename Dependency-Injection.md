@@ -8,3 +8,14 @@
 * Not coupled - Mostly not solving much of business problem. Changes in once class has no relevance in other class.
 * Tightly coupled - Changes in one class costs other class to change as well.
 * Loosely Coupled - Two classes are related but changes in one don't have impact on other.
+
+## Inversion Of Control (IoC)
+
+* IoC is a mechanism where objects define their dependencies, that is, the objects they work together. The container/spring injects those dependencies after creation of beans. This is inverse of regular process & hence called Inversion of Control. This is same as dependency injection.
+
+1. If there are two completely unrelated classes, changes in one will have no impact on other.
+2. Classes cannot work without relationships with other classes.
+3. So, there needs to be a mechanism to connecting classes (dependency).
+4. Dependency between classes was solved by making dependency class member of dependent class.
+5. By making one class member of other class, it becomes responsibility of the dependent class to take care of everything.
+6. Changes in one impacts the other
