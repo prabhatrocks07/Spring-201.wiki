@@ -38,3 +38,14 @@
 4. @Qualifier - Tells which bean to connect
 5. @Autowired - Connect dependency to dependent
 6. @Component
+
+## What Spring provides ?
+
+* It takes the responsibility of object creation & entire life-cycle.
+* It creates both dependent class objects & dependency class objects.
+* It wires/develops the responsibility of connecting objects/beans of different classes.
+
+* ApplicationContext - Using this interface, application can request spring framework to create objects.
+
+* AnnotationConfigApplicationContext - Implementation class
+* Beans by default are singleton.@Scope can be used to make them prototype
