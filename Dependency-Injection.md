@@ -20,4 +20,4 @@
 5. By making one class member of other class, it becomes responsibility of the dependent class to take care of everything.
 6. Changes in one impacts the other
 
-## Terms (https://github.com/prabhatrocks07/Spring-201/wiki/Dependency-Injection/wiki/Dependency-Injection#terms)
+[## Terms] (https://github.com/prabhatrocks07/Spring-201/wiki/Dependency-Injection/wiki/Dependency-Injection#terms)
