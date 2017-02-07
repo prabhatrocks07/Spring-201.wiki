@@ -1,4 +1,4 @@
-``##  Coupling
+##  Coupling
 
 * Relationship among modules
 * Relationship among classes
@@ -70,3 +70,4 @@
       * FileSystemXmlApplicationContext
       * AnnotationConfigApplicationContex
       * XmlWebApplicationContext
+* For e.g. AnnotationConfigApplicationContex takes class name as an input. This class provides mechanism to build beans.
