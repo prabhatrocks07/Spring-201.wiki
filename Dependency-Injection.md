@@ -59,3 +59,10 @@
 >  `<artifactId>spring-context</artifactId>`
 >  `<version>4.3.1.RELEASE</version>`
 >  `</dependency>`
+
+### ApplicationContext
+
+* This is an interface provided by Spring Framework.
+* Application talk to Spring framework using this.
+* The main purpose of application context is to provide configuration to the spring application.
+* There are many implementation of this interface
