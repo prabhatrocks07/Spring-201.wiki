@@ -11,3 +11,11 @@ http://docs.spring.io/spring/docs/current/spring-framework-reference/html/aop.ht
 * Spring framework creates beans/objects of the aspect classes. And, Spring framework also creates beans of business logic classes.
 
 Spring AOP takes out the direct dependency of cross-cutting tasks from classes that we can’t achieve through normal object oriented programming model. For example, we can have a separate class for logging but again the functional classes will have to call these methods to achieve logging across the application.
+
+### How is Spring AOP achieved?
+
+Spring creates a proxy object which envelops around Business Objects and Aspect Objects( Cross cutting concerns - logging) 
+  
+    `Proxy Object -> Employee Object + Logging Object`
+
+For annotation based AOP, the AppConfig class should be annotated with @Configuration @EnableAutoJProxy for creating business beans & aspect beans.
