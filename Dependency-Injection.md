@@ -79,6 +79,35 @@
 
 ### Type of Beans
 
-* Unnamed Beans - beans created without name @Bean. It should be only one, or else creates confusion to spring framework.
+* **Unnamed Beans** - beans created without name @Bean. It should be only one, or else creates confusion to spring framework.
                   This is also known as wiring by type.
-* Named Beans - beans created with name @Bean(name="bata2"). This is used in wiring by name.
+* **Named Beans** - beans created with name @Bean(name="bata2"). This is used in wiring by name.
+
+### Scope
+
+* Singleton/Default - On every getbean(), it returns reference of the same object.
+* Propotype - On every getbean, it returns reference of new object. The bean is created during getContext.
+* Request - The bean with @Request scope is alive in the lifetime request message only.
+* Session - The bean with @Session scope is alive in the lifetime request message only.
+
+Creation of singleton bean happens only in bootup. Everytime you do a getBean for a Prototype bean, a new object is getting created.
+
+### Types of Auto-wiring
+
+* When spring boots up ( when you start the application ), it identifies the dependencies by finding @Autowired.
+* It looks for the dependent beans in Spring Container. And, it connects the beans.
+* During bootup reading bean configuration file, spring would have created beans.
+* By Type - Spring tries to find dependency bean of dependent class using only type information. If no confusion is raised ( not a case of multiple beans of same type )
+* By Name - Using @Qualifier, application code can tell the specific bean the dependent class has dependency. And, it connects to it.
+* A Prototype bean can be dependent on singleton bean. And, vice-versa
+
+
+### Auto-wiring by type
+
+* For resolving dependencies, spring tries to find matching beans. If the matching beans are only one, there is no confusion. And, spring is able to autowire them.
+* Other way to do this is using constructors
+
+### Auto-wiring by name
+
+* If there are multiple matching beans ( of same type ), @Qualifier(value="beanname") helps resolving this. Spring will be able to find the right bean & connect
+* Other way to do this is using setter/getters
