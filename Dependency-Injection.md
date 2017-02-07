@@ -20,7 +20,7 @@
 5. By making one class member of other class, it becomes responsibility of the dependent class to take care of everything.
 6. Changes in one impacts the other
 
-### Terms
+## Terms
 
 * **Dependent Class** - e.g. CarShowroom, The class which is dependent on dependency class
 * **Dependency Class** - e.g. Car, The class which is being dependent on.
@@ -30,7 +30,7 @@
 * Beans - Object of a POJO classes.
 * Container - Holder of all beans
 
-###  Annotations
+##  Annotations
 
 1. @Configuration - This tells spring framework about the class that is capable of providing functions to create beans
 2. @Bean - This tells spring framework about the functions capable of creating beans
