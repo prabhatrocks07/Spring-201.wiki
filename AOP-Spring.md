@@ -31,3 +31,27 @@ An aspect is a class that implements enterprise application concerns that cut ac
 ### Join Point
 
 A join point is the specific point in the application such as method execution, exception handling, changing object variable values etc. In Spring AOP, a join points is always the execution of a method or function call.
+
+### Advice
+
+Advices are actions taken for a particular join point. In terms of programming, they are methods that gets executed when a certain join point with matching pointcut is reached in the application.Function that executes on reaching join point.
+
+### Pointcut
+
+Pointcut are expressions that is matched with join points to determine whether advice needs to be executed or not. Pointcut uses different kinds of expressions that are matched with the join points and Spring framework uses the AspectJ pointcut expression language.
+
+* within - Scope can be anything like class, package etc. @AfterThrowing("within(com.skillspeed.spring.model.Employee)") - Whenever something within Employee class gets executed & throws exception, the corresponding advice gets executed.
+
+* execution - function call @After("execution(* com.skillspeed.spring.service..get())") - Whenever there is a function call & pointcut matches, the corresponding advice gets executed.
+
+### Target Object
+
+They are the object on which advice's are applied. Spring AOP is implemented using runtime proxies so this object is always a proxied object. What is means is that a subclass is created at runtime where the target method is overridden and advices are included based on their configuration.
+
+### AOP proxy
+
+Spring AOP implementation uses JDK dynamic proxy to create the Proxy classes with target classes and advice invocations, these are called AOP proxy classes.
+
+### Weaving
+
+It is the process of linking aspects with other objects to create the advised proxy objects. This can be done at compile time, load time or at runtime. Spring AOP performs weaving at the runtime. Connecting the advices to a joint-point function.
