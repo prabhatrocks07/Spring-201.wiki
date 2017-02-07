@@ -85,10 +85,10 @@
 
 ### Scope
 
-* Singleton/Default - On every getbean(), it returns reference of the same object.
-* Propotype - On every getbean, it returns reference of new object. The bean is created during getContext.
-* Request - The bean with @Request scope is alive in the lifetime request message only.
-* Session - The bean with @Session scope is alive in the lifetime request message only.
+* **Singleton/Default** - On every getBean(), it returns reference of the same object.
+* **Prototype** - On every getBean(), it returns reference of new object. The bean is created during getContext.
+* **Request** - The bean with @Request scope is alive in the lifetime request message only.
+* **Session** - The bean with @Session scope is alive in the lifetime request message only.
 
 Creation of singleton bean happens only in bootup. Everytime you do a getBean for a Prototype bean, a new object is getting created.
 
