@@ -19,3 +19,11 @@ Spring creates a proxy object which envelops around Business Objects and Aspect 
   `Proxy Object -> Employee Object + Logging Object`
 
 For annotation based AOP, the AppConfig class should be annotated with @Configuration @EnableAutoJProxy for creating business beans & aspect beans.
+
+##  Aspect Oriented Programming Core Concepts
+
+Before we dive into implementation of Spring AOP implementation, we should understand the core concepts of AOP.
+
+### Aspect
+
+An aspect is a class that implements enterprise application concerns that cut across multiple classes, such as transaction management, logging & security. Aspects can be a normal class configured through Spring XML configuration or we can use Spring AspectJ integration to define a class as Aspect using @Aspect annotation.
