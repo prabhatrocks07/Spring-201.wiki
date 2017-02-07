@@ -66,3 +66,7 @@
 * Application talk to Spring framework using this.
 * The main purpose of application context is to provide configuration to the spring application.
 * There are many implementation of this interface
+      * AbstractApplicationContext
+      * FileSystemXmlApplicationContext
+      * AnnotationConfigApplicationContex
+      * XmlWebApplicationContext
