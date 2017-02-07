@@ -16,6 +16,6 @@ Spring AOP takes out the direct dependency of cross-cutting tasks from classes t
 
 Spring creates a proxy object which envelops around Business Objects and Aspect Objects( Cross cutting concerns - logging) 
   
-    `Proxy Object -> Employee Object + Logging Object`
+  `Proxy Object -> Employee Object + Logging Object`
 
 For annotation based AOP, the AppConfig class should be annotated with @Configuration @EnableAutoJProxy for creating business beans & aspect beans.
