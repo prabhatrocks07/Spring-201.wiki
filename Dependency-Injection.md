@@ -1,15 +1,15 @@
-##  Coupling
+###  Coupling
 
 * Relationship among modules
 * Relationship among classes
 
-## Types of Coupling
+### Types of Coupling
 
 * Not coupled - Mostly not solving much of business problem. Changes in once class has no relevance in other class.
 * Tightly coupled - Changes in one class costs other class to change as well.
 * Loosely Coupled - Two classes are related but changes in one don't have impact on other.
 
-## Inversion Of Control (IoC)
+### Inversion Of Control (IoC)
 
 * IoC is a mechanism where objects define their dependencies, that is, the objects they work together. The container/spring injects those dependencies after creation of beans. This is inverse of regular process & hence called Inversion of Control. This is same as dependency injection.
 
@@ -20,17 +20,17 @@
 5. By making one class member of other class, it becomes responsibility of the dependent class to take care of everything.
 6. Changes in one impacts the other
 
-## Terms
+### Terms
 
 * **Dependent Class** - e.g. CarShowroom, The class which is dependent on dependency class
 * **Dependency Class** - e.g. Car, The class which is being dependent on.
 
-## Defenition
+###  Defenition
 
 * Beans - Object of a POJO classes.
 * Container - Holder of all beans
 
-## Annotations
+###  Annotations
 
 1. @Configuration - This tells spring framework about the class that is capable of providing functions to create beans
 2. @Bean - This tells spring framework about the functions capable of creating beans
@@ -39,7 +39,7 @@
 5. @Autowired - Connect dependency to dependent
 6. @Component
 
-## What Spring provides ?
+###  What Spring provides ?
 
 * It takes the responsibility of object creation & entire life-cycle.
 * It creates both dependent class objects & dependency class objects.
@@ -50,7 +50,7 @@
 * AnnotationConfigApplicationContext - Implementation class
 * Beans by default are singleton.@Scope can be used to make them prototype
 
-## Using Spring to create objects
+### Using Spring to create objects
 
 * Create a Maven Project, add dependecies 
 
@@ -71,3 +71,14 @@
       * AnnotationConfigApplicationContex
       * XmlWebApplicationContext
 * For e.g. AnnotationConfigApplicationContex takes class name as an input. This class provides mechanism to build beans.
+
+     * When we run the application, spring take's the argument class of AnnotationConfigApplicationContex.
+     * @Configuration tells spring framework that this class will contain functions that is capable of creating beans.
+     * @Bean tells spring that the function following it should be executed to create beans in the startup.
+     * The beans will be floating in the Spring Container.
+
+### Type of Beans
+
+* Unnamed Beans - beans created without name @Bean. It should be only one, or else creates confusion to spring framework.
+                  This is also known as wiring by type.
+* Named Beans - beans created with name @Bean(name="bata2"). This is used in wiring by name.
