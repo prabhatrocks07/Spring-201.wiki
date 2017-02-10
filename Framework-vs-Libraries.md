@@ -1,11 +1,11 @@
-## Framework
+### Framework
 
 * This enforces to write certain things in certain way.
 * Code is developer independent - framework ensures that you write code in a certain way.
 * Easy to maintain & sustain.
 * Libraries can be part of a framework.
 
-## Library
+### Library
 
 * Utilities to help & support developers.
 * Reduce code development time.
